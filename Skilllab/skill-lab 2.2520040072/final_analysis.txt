@@ -1,0 +1,12 @@
+===== Capture 1 =====
+      6 64
+SYN timestamp:
+1795663683.052156000
+===== Capture 2 =====
+      6 64
+SYN timestamp:
+1795663683.052164000
+===== Capture 3 =====
+      5 63
+SYN timestamp:
+1795663683.072230000
